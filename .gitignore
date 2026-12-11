@@ -31,4 +31,5 @@ gtk-3.0/bookmarks
 htop/htoprc
 ibus
 pulse
+tmux/tmux-local.conf
 yarn
