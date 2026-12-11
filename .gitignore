@@ -15,6 +15,7 @@ emacs/elpa
 emacs/elpy
 emacs/eshell
 emacs/ido.last
+emacs/lisp/local.el
 emacs/localhost.el
 emacs/network-security.data
 emacs/projects
@@ -24,6 +25,7 @@ emacs/url
 git/credentials
 git/credentials.template
 gnome-control-center
+go/env
 go/telemetry/local
 gtk-3.0/bookmarks
 htop/htoprc
