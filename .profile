@@ -90,6 +90,8 @@ for i in \
 		/opt/local/bin \
 		/usr/sbin \
 		/usr/bin \
+		/sbin \
+		/bin \
 	; do
 	if ! : ; then
 		[ -d "$i" ] && PATH="${PATH:+$PATH:}${i}"
