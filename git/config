@@ -4,6 +4,7 @@
     co = checkout
     glog = log --graph --oneline --decorate
     hl = log --date=short --graph --pretty='tformat:%C(auto)%d%h: %an %ad% s'
+    rf = restore --source=HEAD --staged --worktree
     st = status
 
 # Automatic `git config branch.BRANCHNAME.rebase true` on new branches/repos
@@ -53,3 +54,6 @@
 [user]
     name = Karrick S. McDermott
     email = karrick@gmail.com
+
+[include]
+    path = ~/.config/git/config-local

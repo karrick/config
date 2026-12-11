@@ -22,6 +22,7 @@ emacs/projects
 emacs/session.*
 emacs/tramp
 emacs/url
+git/config-local
 git/credentials
 git/credentials.template
 gnome-control-center
